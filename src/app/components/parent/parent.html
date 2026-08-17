@@ -1,0 +1,18 @@
+<div class="container">
+
+    <!-- model -->
+    <h1>checked Value in parent: {{checkedValue()}}</h1>
+    <app-child [(checkedValue)]="checkedValue"></app-child>
+
+    <!-- ============================================================ -->
+    <!-- input and output signals-->
+
+    <!-- <h1>checkedValue in parent: {{checkedValue()}}</h1>
+    <app-child [checkedValue]="checkedValue()" (checkedChange)="checkedValue.set($event)"></app-child> -->
+
+    <!-- ============================================================ -->
+    <!-- old @input and @Output -->
+
+    <!-- <h1>checkedValue in parent: {{checkedValue}}</h1>
+    <app-child [checkedValue]="checkedValue" (checkedChange)="checkedValue = $event"></app-child> -->
+</div>
