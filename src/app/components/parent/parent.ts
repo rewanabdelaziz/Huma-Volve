@@ -10,6 +10,9 @@ import { Child } from "../child/child";
 export class Parent {
   // model 
   checkedValue = signal(true)
+  toggle(){
+    this.checkedValue.update(val => !val)
+  }
 
   // ===============================
   // input and output signals
